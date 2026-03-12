@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy Bakery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="top">
+        <a class="brand" href="#home">Yummy Bakery</a>
+        <div class="menu-toggle" id="menuToggle">
+            <input type="checkbox" id="menuCheckbox">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul id="navList">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#home" class="nav-link">Products</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO HEADER -->
+    <section id="home">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Yummy Cake<br>& Bakery</h2>
+                <p>Cake · Donut · Pastry</p>
+            </div>
+        </div>
+        <div class="feature-card feature-1">
+            <div class="text">
+                <div class="price">IDR 100k</div>
+                <div class="item-name">Cake</div>
+            </div>
+        </div>
+        <div class="feature-card feature-2">
+            <div class="text">
+                <div class="price">IDR 67K</div>
+                <div class="item-name">Donut</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES / PRODUCTS -->
+    <section id="products">
+        <p class="section-label">What We Offer</p>
+        <h2 class="section-title">Our Services</h2>
+        <div class="services">
+            <div class="service">
+                <div class="icon">🍩</div>
+                <h3>Snacks</h3>
+                <p>Aneka kue dan roti lezat sebagai camilan ringan untuk menemani aktivitas harian Anda</p>
+            </div>
+            <div class="service">
+                <div class="icon">☕</div>
+                <h3>Coffee Break</h3>
+                <p>Aneka kue dan roti lembut, sempurna menemani waktu coffee break bersama kopi hangat</p>
+            </div>
+            <div class="service">
+                <div class="icon">🎂</div>
+                <h3>Birthday</h3>
+                <p>Kue ulang tahun dan roti spesial dibuat indah untuk merayakan momen birthday istimewa</p>
+            </div>
+            <div class="service">
+                <div class="icon">👥</div>
+                <h3>Gathering</h3>
+                <p>Pilihan kue dan roti lezat untuk acara gathering hangat bersama keluarga dan teman</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="about-inner">
+            <div class="about-text">
+                <p class="section-label">Our Story</p>
+                <h2 class="section-title">Baked with Love,<br>Since 2020</h2>
+                <p>Yummy Bakery lahir dari kecintaan mendalam terhadap seni membuat kue dan roti. Kami percaya bahwa setiap gigitan harus membawa kebahagiaan — dari bahan-bahan pilihan berkualitas tinggi, dipanggang dengan penuh perhatian oleh tangan-tangan terampil kami.</p>
+                <p>Berlokasi di Purwokerto, toko kami telah melayani ribuan pelanggan setia dengan berbagai pilihan kue, donat, pastry, dan roti artisan. Setiap produk dibuat segar setiap hari tanpa bahan pengawet, memastikan cita rasa terbaik sampai ke tangan Anda.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="number">5+</div>
+                        <div class="label">Tahun Berdiri</div>
+                    </div>
+                    <div class="stat">
+                        <div class="number">50+</div>
+                        <div class="label">Menu Produk</div>
+                    </div>
+                    <div class="stat">
+                        <div class="number">5K+</div>
+                        <div class="label">Pelanggan Puas</div>
+                    </div>
+                    <div class="stat">
+                        <div class="number">100%</div>
+                        <div class="label">Bahan Segar</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="about-visual-grid">
+                    <img src="img/hero.jpg" alt="Bakery">
+                    <img src="img/redvelvetcake.jpg" alt="Cake">
+                    <img src="img/donat.jpg" alt="Donut">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <p class="section-label">Our Collection</p>
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+            <img src="img/gallery1.jpg" alt="Gallery 1">
+            <img src="img/gallery2.jpg" alt="Gallery 2">
+            <img src="img/gallery3.jpg" alt="Gallery 3">
+            <img src="img/gallery4.jpg" alt="Gallery 4">
+            <img src="img/gallery5.jpg" alt="Gallery 5">
+            <img src="img/gallery6.jpg" alt="Gallery 6">
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 <span>Yummy Bakery</span> — Baked with ❤️</p>
+    </footer>
+
+    <script>
+        const menuCheckbox = document.getElementById('menuCheckbox');
+        const navList = document.getElementById('navList');
+
+        menuCheckbox.addEventListener('change', function () {
+            navList.classList.toggle('open', this.checked);
+        });
+
+        // Close menu on nav link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuCheckbox.checked = false;
+                navList.classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>
